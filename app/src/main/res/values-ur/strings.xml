@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کیو آر اسٹوڈیو</string>
+    <string name="app_tagline">پڑھیں · بنائیں · محفوظ کریں</string>
+    <string name="brand_subtitle">اپرچر یو آئی ڈیزائن سسٹم</string>
+
+    <string name="nav_home">ہوم</string>
+    <string name="nav_create">بنائیں</string>
+    <string name="nav_scan">اسکین</string>
+    <string name="nav_history">ہسٹری</string>
+    <string name="nav_settings">ترتیبات</string>
+
+    <string name="select_language">زبان منتخب کریں</string>
+    <string name="search_language">زبانیں تلاش کریں…</string>
+    <string name="continue_button">جاری رکھیں</string>
+
+    <string name="scanned_count_label">اسکین شدہ</string>
+    <string name="created_count_label">بنائے گئے</string>
+    <string name="quick_scan_title">کوئیک اپرچر فائنڈر</string>
+    <string name="quick_scan_subtitle">اعلیٰ درستگی کے لیے کوڈ کو ویو فائنڈر میں سیدھا رکھیں</string>
+    <string name="start_scanner">اسکینر کھولیں</string>
+    <string name="create_shortcuts">کوڈز بنائیں</string>
+    <string name="recent_activity">حالیہ سرگرمی</string>
+    <string name="view_all">سب دیکھیں</string>
+
+    <string name="cat_all">سب</string>
+    <string name="cat_links">لنکس</string>
+    <string name="cat_people">افراد</string>
+    <string name="cat_connect">رابطہ</string>
+    <string name="cat_pay">ادائیگی</string>
+    <string name="cat_social">سوشل</string>
+    <string name="cat_barcodes">بارکوڈز</string>
+
+    <string name="type_website">ویب سائٹ یو آر ایل</string>
+    <string name="type_wifi">وائی فائی نیٹ ورک</string>
+    <string name="type_contact">رابطہ کارڈ (vCard)</string>
+    <string name="type_whatsapp">واٹس ایپ</string>
+    <string name="type_location">مقام کا نقشہ</string>
+    <string name="type_email">ای میل ایڈریس</string>
+    <string name="type_text">سادہ متن</string>
+    <string name="type_event">کیلنڈر ایونٹ</string>
+    <string name="type_payment">ادائیگی (پیمنٹ)</string>
+    <string name="type_social_instagram">انسٹاگرام پروفائل</string>
+    <string name="type_social_facebook">فیس بک پیج</string>
+    <string name="type_social_linkedin">لنکڈ ان پروفائل</string>
+    <string name="type_social_tiktok">ٹک ٹاک پروفائل</string>
+    <string name="type_social_youtube">یوٹیوب چینل</string>
+    <string name="type_social_x">ایکس (ٹویٹر)</string>
+    <string name="type_social_telegram">ٹیلیگرام لنک</string>
+    <string name="type_barcode_ean13">ای اے این-13 پروڈکٹ</string>
+    <string name="type_barcode_code128">کوڈ 128 اثاثہ</string>
+    <string name="type_bulk_csv">بلک سی ایس وی اپ لوڈ</string>
+
+    <string name="scanner_mode_qr">کیو آر کوڈ</string>
+    <string name="scanner_mode_barcode">بارکوڈ</string>
+    <string name="flashlight">ٹارچ</string>
+    <string name="gallery">گیلری</string>
+    <string name="security_safe">محفوظ لنک (HTTPS)</string>
+    <string name="security_unverified">غیر تصدیق شدہ پے لوڈ</string>
+    <string name="action_open_link">لنک کھولیں</string>
+    <string name="action_copy">کاپی کریں</string>
+    <string name="action_share">شیئر کریں</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_export">ایکسپورٹ کریں</string>
+    <string name="link_detected">پہچان لیا گیا</string>
+
+    <string name="customization_title">اسٹوڈیو کسٹمائزر</string>
+    <string name="scan_safe_contrast">اسکین محفوظ کنٹراسٹ 14:1</string>
+    <string name="contrast_warning">کم کنٹراسٹ! اسکین ہونے میں مشکل ہو سکتی ہے۔</string>
+    <string name="tab_colour">رنگ</string>
+    <string name="tab_pattern">پیٹرن</string>
+    <string name="tab_eyes">آنکھیں</string>
+    <string name="tab_logo">لوگو</string>
+    <string name="tab_frame">فریم</string>
+    <string name="fg_color">پیش منظر</string>
+    <string name="bg_color">پس منظر</string>
+    <string name="eye_color">آئی اسٹائل کلر</string>
+    <string name="pattern_square">مربع</string>
+    <string name="pattern_dots">نقطے</string>
+    <string name="pattern_rounded">گول</string>
+    <string name="pattern_smooth">ہموار</string>
+    <string name="eye_square">اسکوائر باکس</string>
+    <string name="eye_rounded">گول</string>
+    <string name="eye_circle">دائرہ</string>
+    <string name="eye_leaf">پتہ نما</string>
+    <string name="logo_none">کوئی نہیں</string>
+    <string name="logo_aperture">اپرچر</string>
+    <string name="logo_custom">کسٹم</string>
+    <string name="frame_none">کوئی نہیں</string>
+    <string name="frame_simple">سادہ بارڈر</string>
+    <string name="frame_badge">اپرچر بیج</string>
+    <string name="frame_header">اسکین می ہیڈر</string>
+    <string name="frame_text_hint">کسٹم فریم ٹیکسٹ</string>
+    <string name="export_format">ایکسپورٹ فارمیٹ:</string>
+    <string name="save_and_export">محفوظ کریں اور ایکسپورٹ کریں</string>
+
+    <string name="library_title">کوڈ لائبریری</string>
+    <string name="tab_scanned">اسکین شدہ</string>
+    <string name="tab_created">بنائے گئے</string>
+    <string name="tab_favorites">پسندیدہ</string>
+    <string name="search_history">لائبریری تلاش کریں…</string>
+    <string name="empty_history">ہسٹری میں کوئی کوڈ نہیں ملا</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="pro_card_title">کیو آر اسٹوڈیو پرو</string>
+    <string name="pro_card_subtitle">لامحدود ایچ ڈی ایکسپورٹ، ویکٹر ایس وی جی اور لوگو اوورلے انلاک کریں</string>
+    <string name="pro_upgrade_button">پرو میں اپ گریڈ کریں</string>
+    <string name="pro_active">پرو سبسکرپشن فعال ہے</string>
+    <string name="pref_language">زبان</string>
+    <string name="pref_theme">تھیم موڈ</string>
+    <string name="theme_dark">ڈارک (ڈیفالٹ)</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_system">سسٹم</string>
+    <string name="pref_accent">ایسنٹ کلر</string>
+    <string name="scanner_options">اسکینر کے اختیارات</string>
+    <string name="haptics_label">ہیپٹک فیڈبیک</string>
+    <string name="auto_copy_label">کلپ بورڈ پر آٹو کاپی</string>
+    <string name="auto_open_label">ویب لنکس آٹو اوپن</string>
+    <string name="privacy_security">پرائیویسی اور سیکیورٹی</string>
+    <string name="app_lock_label">ایپ لاک (بایومیٹرکس)</string>
+    <string name="clear_history">تمام ہسٹری ڈیلٹ کریں</string>
+
+    <string name="paywall_title">اپرچر اسٹوڈیو پرو</string>
+    <string name="paywall_subtitle">ماسٹر لیول کیو آر جنریشن اور ہائی پریزیشن اسکیننگ ٹولز</string>
+    <string name="feature_unlimited_export">لامحدود ایچ ڈی ایکسپورٹ (PNG, JPG, SVG, PDF)</string>
+    <string name="feature_vector_svg">ویکٹر ایس وی جی اور پرنٹ ریڈی پی ڈی ایف</string>
+    <string name="feature_logo_overlay">کسٹم برانڈ لوگو اور آئی اسٹائلز</string>
+    <string name="feature_batch_csv">بلک سی ایس وی جنریٹر اور بیچ اسکیننگ</string>
+    <string name="feature_cloud_backup">انکرپٹڈ لوکل اور ہسٹری بیک اپ</string>
+    <string name="plan_annual_title">سالانہ پرو</string>
+    <string name="plan_annual_price">$29.99 / سال</string>
+    <string name="plan_annual_tag">58% بچت</string>
+    <string name="plan_monthly_title">ماہانہ پرو</string>
+    <string name="plan_monthly_price">$5.99 / ماہ</string>
+    <string name="continue_with_pro">اپراچر پرو سبسکرائب کریں</string>
+    <string name="continue_free">فری پلان کے ساتھ جاری رکھیں</string>
+    <string name="restore_purchases">خریداری بحال کریں</string>
+    <string name="terms_and_privacy">شرائط و ضوابط · پرائیویسی پالیسی</string>
+</resources>

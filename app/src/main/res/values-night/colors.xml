@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aperture Luxury Dark Palette -->
+    <color name="bg_dark_primary">#0D0D0B</color>
+    <color name="bg_dark_secondary">#121210</color>
+    <color name="bg_dark_card">#171715</color>
+    <color name="bg_dark_card_elevated">#1D1C19</color>
+    <color name="bg_dark_surface">#22211D</color>
+
+    <!-- Strokes & Dividers -->
+    <color name="stroke_subtle">#2A2824</color>
+    <color name="stroke_medium">#3A3732</color>
+    <color name="stroke_gold">#4D3D1B</color>
+
+    <!-- Warm Gold Accents -->
+    <color name="gold_primary">#F2BD4A</color>
+    <color name="gold_secondary">#E5AC38</color>
+    <color name="gold_dark">#8C6618</color>
+    <color name="gold_light">#FFF3D1</color>
+    <color name="gold_transparent">#1EF2BD4A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F5F4F0</color>
+    <color name="text_secondary">#A19F98</color>
+    <color name="text_muted">#66645E</color>
+    <color name="text_on_gold">#0D0D0B</color>
+
+    <!-- Status Colors -->
+    <color name="status_safe">#34C759</color>
+    <color name="status_warning">#FF9500</color>
+    <color name="status_danger">#FF3B30</color>
+    <color name="status_info">#0A84FF</color>
+
+    <!-- Basic fallback colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

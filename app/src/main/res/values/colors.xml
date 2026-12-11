@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Palette -->
+    <color name="bg_dark_primary">#F8F9FA</color>
+    <color name="bg_dark_secondary">#F0F0F3</color>
+    <color name="bg_dark_card">#FFFFFF</color>
+    <color name="bg_dark_card_elevated">#EFEFF3</color>
+    <color name="bg_dark_surface">#E5E5EA</color>
+
+    <!-- Strokes & Dividers -->
+    <color name="stroke_subtle">#E0E0E0</color>
+    <color name="stroke_medium">#C7C7CC</color>
+    <color name="stroke_gold">#E5AC38</color>
+
+    <!-- Warm Gold Accents -->
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_secondary">#C59B27</color>
+    <color name="gold_dark">#A67C10</color>
+    <color name="gold_light">#FFF3D1</color>
+    <color name="gold_transparent">#1ED4AF37</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_muted">#999999</color>
+    <color name="text_on_gold">#0D0D0B</color>
+
+    <!-- Status Colors -->
+    <color name="status_safe">#34C759</color>
+    <color name="status_warning">#FF9500</color>
+    <color name="status_danger">#FF3B30</color>
+    <color name="status_info">#0A84FF</color>
+
+    <!-- Basic fallback colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

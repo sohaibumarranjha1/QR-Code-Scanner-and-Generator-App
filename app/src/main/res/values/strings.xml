@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Studio</string>
+    <string name="app_tagline">READ · MAKE · KEEP</string>
+    <string name="brand_subtitle">Aperture UI Design System</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Splash & Language -->
+    <string name="select_language">Select Language</string>
+    <string name="search_language">Search languages&#8230;</string>
+    <string name="continue_button">Continue</string>
+
+    <!-- Dashboard -->
+    <string name="scanned_count_label">Scanned</string>
+    <string name="created_count_label">Created</string>
+    <string name="quick_scan_title">Quick Aperture Finder</string>
+    <string name="quick_scan_subtitle">Align code within viewfinder for high-precision recognition</string>
+    <string name="start_scanner">Open Scanner</string>
+    <string name="create_shortcuts">Create Codes</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="view_all">View All</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_links">Links</string>
+    <string name="cat_people">People</string>
+    <string name="cat_connect">Connect</string>
+    <string name="cat_pay">Pay</string>
+    <string name="cat_social">Social</string>
+    <string name="cat_barcodes">Barcodes</string>
+
+    <!-- QR Types -->
+    <string name="type_website">Website URL</string>
+    <string name="type_wifi">Wi-Fi Network</string>
+    <string name="type_contact">Contact vCard</string>
+    <string name="type_whatsapp">WhatsApp</string>
+    <string name="type_location">Location Map</string>
+    <string name="type_email">Email Address</string>
+    <string name="type_text">Plain Text</string>
+    <string name="type_event">Calendar Event</string>
+    <string name="type_payment">Payment UPI / Card</string>
+    <string name="type_social_instagram">Instagram Profile</string>
+    <string name="type_social_facebook">Facebook Page</string>
+    <string name="type_social_linkedin">LinkedIn Profile</string>
+    <string name="type_social_tiktok">TikTok Profile</string>
+    <string name="type_social_youtube">YouTube Channel</string>
+    <string name="type_social_x">X (Twitter)</string>
+    <string name="type_social_telegram">Telegram Link</string>
+    <string name="type_barcode_ean13">EAN-13 Product</string>
+    <string name="type_barcode_code128">Code 128 Asset</string>
+    <string name="type_bulk_csv">Bulk CSV Upload</string>
+
+    <!-- Scanner -->
+    <string name="scanner_mode_qr">QR CODE</string>
+    <string name="scanner_mode_barcode">BARCODE</string>
+    <string name="flashlight">Flashlight</string>
+    <string name="gallery">Gallery</string>
+    <string name="security_safe">HTTPS Verified · Safe Link</string>
+    <string name="security_unverified">Unverified Payload</string>
+    <string name="action_open_link">Open Link</string>
+    <string name="action_copy">Copy Content</string>
+    <string name="action_share">Share Code</string>
+    <string name="action_save">Save Item</string>
+    <string name="action_export">Export Code</string>
+    <string name="link_detected">Payload Recognized</string>
+
+    <!-- Customization Studio -->
+    <string name="customization_title">Studio Customizer</string>
+    <string name="scan_safe_contrast">Scan-safe contrast 14:1</string>
+    <string name="contrast_warning">Low contrast ratio! Might not scan easily.</string>
+    <string name="tab_colour">Colour</string>
+    <string name="tab_pattern">Pattern</string>
+    <string name="tab_eyes">Eyes</string>
+    <string name="tab_logo">Logo</string>
+    <string name="tab_frame">Frame</string>
+    <string name="fg_color">Foreground</string>
+    <string name="bg_color">Background</string>
+    <string name="eye_color">Eye Style Color</string>
+    <string name="pattern_square">Square</string>
+    <string name="pattern_dots">Dots</string>
+    <string name="pattern_rounded">Rounded</string>
+    <string name="pattern_smooth">Smooth</string>
+    <string name="eye_square">Square Box</string>
+    <string name="eye_rounded">Rounded</string>
+    <string name="eye_circle">Circle Ring</string>
+    <string name="eye_leaf">Leaf Shape</string>
+    <string name="logo_none">None</string>
+    <string name="logo_aperture">Aperture</string>
+    <string name="logo_custom">Custom</string>
+    <string name="frame_none">None</string>
+    <string name="frame_simple">Simple Border</string>
+    <string name="frame_badge">Aperture Badge</string>
+    <string name="frame_header">Scan Me Header</string>
+    <string name="frame_text_hint">Custom Frame Text</string>
+    <string name="export_format">Export Format:</string>
+    <string name="save_and_export">Save and Export QR Code</string>
+
+    <!-- History / Library -->
+    <string name="library_title">Code Library</string>
+    <string name="tab_scanned">Scanned</string>
+    <string name="tab_created">Created</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="search_history">Search library&#8230;</string>
+    <string name="empty_history">No codes found in history</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Preferences</string>
+    <string name="pro_card_title">QR Studio Pro</string>
+    <string name="pro_card_subtitle">Unlock Unlimited HD Export, Vector SVG &amp; Logo Overlays</string>
+    <string name="pro_upgrade_button">Upgrade to Pro</string>
+    <string name="pro_active">Pro Subscription Active</string>
+    <string name="pref_language">Language</string>
+    <string name="pref_theme">Theme Mode</string>
+    <string name="theme_dark">Dark (Default)</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="pref_accent">Accent Color</string>
+    <string name="scanner_options">Scanner Options</string>
+    <string name="haptics_label">Haptic Feedback</string>
+    <string name="auto_copy_label">Auto-Copy Link to Clipboard</string>
+    <string name="auto_open_label">Auto-Open Web Links</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="app_lock_label">App Lock (Passcode / Biometrics)</string>
+    <string name="clear_history">Clear All History Data</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">Aperture Studio Pro</string>
+    <string name="paywall_subtitle">Master level QR generation &amp; high precision scanning tools</string>
+    <string name="feature_unlimited_export">Unlimited HD Export (PNG, JPG, SVG, PDF)</string>
+    <string name="feature_vector_svg">Vector SVG Export &amp; Print-Ready PDF</string>
+    <string name="feature_logo_overlay">Custom Brand Logo Overlays &amp; Eye Styles</string>
+    <string name="feature_batch_csv">Bulk CSV Generator &amp; Batch Scanning</string>
+    <string name="feature_cloud_backup">Encrypted Local &amp; History Backup</string>
+    <string name="plan_annual_title">Annual Pro</string>
+    <string name="plan_annual_price">$29.99 / year ($2.49/mo)</string>
+    <string name="plan_annual_tag">SAVE 58%</string>
+    <string name="plan_monthly_title">Monthly Pro</string>
+    <string name="plan_monthly_price">$5.99 / month</string>
+    <string name="continue_with_pro">Subscribe to Aperture Pro</string>
+    <string name="continue_free">Continue with Free Plan</string>
+    <string name="restore_purchases">Restore Purchases</string>
+    <string name="terms_and_privacy">Terms of Service · Privacy Policy</string>
+</resources>

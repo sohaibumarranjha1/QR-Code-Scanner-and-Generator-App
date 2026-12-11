@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Outer Golden Ring -->
+    <path
+        android:pathData="M24,4 C12.95,4 4,12.95 4,24 C4,35.05 12.95,44 24,44 C35.05,44 44,35.05 44,24 C44,12.95 35.05,4 24,4 Z"
+        android:strokeColor="#F2BD4A"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"/>
+    <!-- Aperture Blades -->
+    <path
+        android:pathData="M24,8 L16,24 L24,20 Z"
+        android:fillColor="#F2BD4A"/>
+    <path
+        android:pathData="M40,24 L24,16 L28,24 Z"
+        android:fillColor="#E5AC38"/>
+    <path
+        android:pathData="M24,40 L32,24 L24,28 Z"
+        android:fillColor="#F2BD4A"/>
+    <path
+        android:pathData="M8,24 L24,32 L20,24 Z"
+        android:fillColor="#E5AC38"/>
+    <!-- Center Eye Dot -->
+    <path
+        android:pathData="M24,20 C21.79,20 20,21.79 20,24 C20,26.21 21.79,28 24,28 C26.21,28 28,26.21 28,24 C28,21.79 26.21,20 24,20 Z"
+        android:fillColor="#F2BD4A"/>
+</vector>

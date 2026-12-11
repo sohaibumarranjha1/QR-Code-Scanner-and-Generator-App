@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR स्टूडियो</string>
+    <string name="app_tagline">पढ़ें · बनाएं · रखें</string>
+    <string name="brand_subtitle">अपर्चर यूआई डिज़ाइन सिस्टम</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_create">बनाएं</string>
+    <string name="nav_scan">स्कैन</string>
+    <string name="nav_history">हिस्ट्री</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="select_language">भाषा चुनें</string>
+    <string name="search_language">भाषाएं खोजें…</string>
+    <string name="continue_button">जारी रखें</string>
+
+    <string name="scanned_count_label">स्कैन किए गए</string>
+    <string name="created_count_label">बनाए गए</string>
+    <string name="quick_scan_title">क्विक अपर्चर फाइंडर</string>
+    <string name="quick_scan_subtitle">उच्च सटीकता के लिए कोड को व्यूफाइंडर में रखें</string>
+    <string name="start_scanner">स्कैनर खोलें</string>
+    <string name="create_shortcuts">कोड बनाएं</string>
+    <string name="recent_activity">हाल की गतिविधि</string>
+    <string name="view_all">सभी देखें</string>
+
+    <string name="cat_all">सभी</string>
+    <string name="cat_links">लिंक</string>
+    <string name="cat_people">लोग</string>
+    <string name="cat_connect">कनेक्ट</string>
+    <string name="cat_pay">पे</string>
+    <string name="cat_social">सोशल</string>
+    <string name="cat_barcodes">बारकोड</string>
+
+    <string name="type_website">वेबसाइट यूआरएल</string>
+    <string name="type_wifi">वाई-फाई नेटवर्क</string>
+    <string name="type_contact">संपर्क vCard</string>
+    <string name="type_whatsapp">व्हाट्सएप</string>
+    <string name="type_location">लोकेशन मैप</string>
+    <string name="type_email">ईमेल पता</string>
+    <string name="type_text">सादा पाठ</string>
+    <string name="type_event">कैलेंडर इवेंट</string>
+    <string name="type_payment">भुगतान (Payment)</string>
+    <string name="type_social_instagram">इंस्टाग्राम प्रोफाइल</string>
+    <string name="type_social_facebook">फेसबुक पेज</string>
+    <string name="type_social_linkedin">लिंक्डइन प्रोफाइल</string>
+    <string name="type_social_tiktok">टिकटोक प्रोफाइल</string>
+    <string name="type_social_youtube">यूट्यूब चैनल</string>
+    <string name="type_social_x">एक्स (ट्विटर)</string>
+    <string name="type_social_telegram">टेलीग्राम लिंक</string>
+    <string name="type_barcode_ean13">ईएएन-13 उत्पाद</string>
+    <string name="type_barcode_code128">कोड 128 एसेट</string>
+    <string name="type_bulk_csv">बल्क सीएसवी अपलोड</string>
+
+    <string name="scanner_mode_qr">QR कोड</string>
+    <string name="scanner_mode_barcode">बारकोड</string>
+    <string name="flashlight">फ्लैशलाइट</string>
+    <string name="gallery">गैलरी</string>
+    <string name="security_safe">सुरक्षित लिंक (HTTPS)</string>
+    <string name="security_unverified">अत्यासपद्य पेलोड</string>
+    <string name="action_open_link">लिंक खोलें</string>
+    <string name="action_copy">कॉपी करें</string>
+    <string name="action_share">शेयर करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_export">एक्सपोर्ट करें</string>
+    <string name="link_detected">पहचाना गया</string>
+
+    <string name="customization_title">स्टूडियो कस्टमाइज़र</string>
+    <string name="scan_safe_contrast">स्कैन-सुरक्षित कंट्रास्ट 14:1</string>
+    <string name="contrast_warning">कम कंट्रास्ट! स्कैन करने में कठिनाई हो सकती है।</string>
+    <string name="tab_colour">रंग</string>
+    <string name="tab_pattern">पैटर्न</string>
+    <string name="tab_eyes">आईज़</string>
+    <string name="tab_logo">लोगो</string>
+    <string name="tab_frame">फ्रेम</string>
+    <string name="fg_color">फोरग्राउंड</string>
+    <string name="bg_color">बैकग्राउंड</string>
+    <string name="eye_color">आई स्टाइल रंग</string>
+    <string name="pattern_square">वर्ग</string>
+    <string name="pattern_dots">बिंदु</string>
+    <string name="pattern_rounded">गोलाकार</string>
+    <string name="pattern_smooth">चिकना</string>
+    <string name="eye_square">स्क्वायर बॉक्स</string>
+    <string name="eye_rounded">गोलाकार</string>
+    <string name="eye_circle">सर्कल</string>
+    <string name="eye_leaf">पत्ती</string>
+    <string name="logo_none">कोई नहीं</string>
+    <string name="logo_aperture">अपर्चर</string>
+    <string name="logo_custom">कस्टम</string>
+    <string name="frame_none">कोई नहीं</string>
+    <string name="frame_simple">सरल बॉर्डर</string>
+    <string name="frame_badge">अपर्चर बैज</string>
+    <string name="frame_header">स्कैन मी</string>
+    <string name="frame_text_hint">कस्टम फ्रेम टेक्स्ट</string>
+    <string name="export_format">एक्सपोर्ट फॉर्मेट:</string>
+    <string name="save_and_export">सहेजें और एक्सपोर्ट करें</string>
+
+    <string name="library_title">कोड लाइब्रेरी</string>
+    <string name="tab_scanned">स्कैन किए गए</string>
+    <string name="tab_created">बनाए गए</string>
+    <string name="tab_favorites">पसंदीदा</string>
+    <string name="search_history">लाइब्रेरी खोजें…</string>
+    <string name="empty_history">हिस्ट्री में कोई कोड नहीं मिला</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="pro_card_title">QR स्टूडियो प्रो</string>
+    <string name="pro_card_subtitle">असीमित एचडी एक्सपोर्ट, वेक्टर एसवीजी और लोगो ओवरले अनलॉक करें</string>
+    <string name="pro_upgrade_button">प्रो में अपग्रेड करें</string>
+    <string name="pro_active">प्रो सब्सक्रिप्शन सक्रिय है</string>
+    <string name="pref_language">भाषा</string>
+    <string name="pref_theme">थीम मोड</string>
+    <string name="theme_dark">डार्क (डिफ़ॉल्ट)</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="pref_accent">एंसेंट कलर</string>
+    <string name="scanner_options">स्कैनर विकल्प</string>
+    <string name="haptics_label">हैप्टिक फीडबैक</string>
+    <string name="auto_copy_label">क्लिपबोर्ड पर ऑटो-कॉपी</string>
+    <string name="auto_open_label">वेब लिंक ऑटो-ओपन</string>
+    <string name="privacy_security">गोपनीयता और सुरक्षा</string>
+    <string name="app_lock_label">ऐप लॉक (बायोमेट्रिक्स)</string>
+    <string name="clear_history">सभी हिस्ट्री हटाएं</string>
+
+    <string name="paywall_title">अपर्चर स्टूडियो प्रो</string>
+    <string name="paywall_subtitle">मास्टर लेवल QR जनरेशन और हाई प्रिसिजन स्कैनिंग टूल्स</string>
+    <string name="feature_unlimited_export">असीमित एचडी एक्सपोर्ट (PNG, JPG, SVG, PDF)</string>
+    <string name="feature_vector_svg">वेक्टर एसवीजी और प्रिंट-रेडी पीडीएफ</string>
+    <string name="feature_logo_overlay">कस्टम ब्रांड लोगो और आई स्टाइल</string>
+    <string name="feature_batch_csv">बल्क सीएसवी जनरेटर और बैच स्कैनिंग</string>
+    <string name="feature_cloud_backup">एन्क्रिप्टेड लोकल और हिस्ट्री बैकअप</string>
+    <string name="plan_annual_title">वार्षिक प्रो</string>
+    <string name="plan_annual_price">$29.99 / वर्ष</string>
+    <string name="plan_annual_tag">58% बचत</string>
+    <string name="plan_monthly_title">मासिक प्रो</string>
+    <string name="plan_monthly_price">$5.99 / माह</string>
+    <string name="continue_with_pro">अपर्चर प्रो सब्सक्राइब करें</string>
+    <string name="continue_free">फ्री प्लान के साथ जारी रखें</string>
+    <string name="restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+    <string name="terms_and_privacy">नियम और शर्तें · गोपनीयता नीति</string>
+</resources>

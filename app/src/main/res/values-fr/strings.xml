@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Studio</string>
+    <string name="app_tagline">LIRE · CRÉER · CONSERVER</string>
+    <string name="brand_subtitle">Système de Design Aperture UI</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_create">Créer</string>
+    <string name="nav_scan">Scanner</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <string name="select_language">Choisir la Langue</string>
+    <string name="search_language">Rechercher des langues…</string>
+    <string name="continue_button">Continuer</string>
+
+    <string name="scanned_count_label">Scannés</string>
+    <string name="created_count_label">Créés</string>
+    <string name="quick_scan_title">Recherche Rapide Aperture</string>
+    <string name="quick_scan_subtitle">Alignez le code dans le viseur</string>
+    <string name="start_scanner">Ouvrir le Scanner</string>
+    <string name="create_shortcuts">Créer des Codes</string>
+    <string name="recent_activity">Activité Récente</string>
+    <string name="view_all">Tout Voir</string>
+
+    <string name="cat_all">Tout</string>
+    <string name="cat_links">Liens</string>
+    <string name="cat_people">Personnes</string>
+    <string name="cat_connect">Connexion</string>
+    <string name="cat_pay">Paiement</string>
+    <string name="cat_social">Social</string>
+    <string name="cat_barcodes">Codes-barres</string>
+
+    <string name="type_website">URL de Site Web</string>
+    <string name="type_wifi">Réseau Wi-Fi</string>
+    <string name="type_contact">Contact vCard</string>
+    <string name="type_whatsapp">WhatsApp</string>
+    <string name="type_location">Emplacement</string>
+    <string name="type_email">Adresse E-mail</string>
+    <string name="type_text">Texte Brut</string>
+    <string name="type_event">Événement</string>
+    <string name="type_payment">Paiement</string>
+    <string name="type_social_instagram">Instagram</string>
+    <string name="type_social_facebook">Facebook</string>
+    <string name="type_social_linkedin">LinkedIn</string>
+    <string name="type_social_tiktok">TikTok</string>
+    <string name="type_social_youtube">YouTube</string>
+    <string name="type_social_x">X (Twitter)</string>
+    <string name="type_social_telegram">Telegram</string>
+    <string name="type_barcode_ean13">Produit EAN-13</string>
+    <string name="type_barcode_code128">Code 128</string>
+    <string name="type_bulk_csv">Téléchargement CSV</string>
+
+    <string name="scanner_mode_qr">CODE QR</string>
+    <string name="scanner_mode_barcode">CODE-BARRES</string>
+    <string name="flashlight">Lampe torche</string>
+    <string name="gallery">Galerie</string>
+    <string name="security_safe">Vérifié HTTPS · Lien Sûr</string>
+    <string name="security_unverified">Charge Non Vérifiée</string>
+    <string name="action_open_link">Ouvrir le Lien</string>
+    <string name="action_copy">Copier le Contenu</string>
+    <string name="action_share">Partager</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_export">Exporter</string>
+    <string name="link_detected">Charge Reconnaissable</string>
+
+    <string name="customization_title">Personnalisateur Studio</string>
+    <string name="scan_safe_contrast">Contraste sûr 14:1</string>
+    <string name="contrast_warning">Faible contraste ! Scan difficile.</string>
+    <string name="tab_colour">Couleur</string>
+    <string name="tab_pattern">Motif</string>
+    <string name="tab_eyes">Yeux</string>
+    <string name="tab_logo">Logo</string>
+    <string name="tab_frame">Cadre</string>
+    <string name="fg_color">Premier plan</string>
+    <string name="bg_color">Arrière-plan</string>
+    <string name="eye_color">Couleur des Yeux</string>
+    <string name="pattern_square">Carré</string>
+    <string name="pattern_dots">Points</string>
+    <string name="pattern_rounded">Arrondi</string>
+    <string name="pattern_smooth">Lisse</string>
+    <string name="eye_square">Boîte Carrée</string>
+    <string name="eye_rounded">Arrondi</string>
+    <string name="eye_circle">Cercle</string>
+    <string name="eye_leaf">Feuille</string>
+    <string name="logo_none">Aucun</string>
+    <string name="logo_aperture">Aperture</string>
+    <string name="logo_custom">Personnalisé</string>
+    <string name="frame_none">Aucun</string>
+    <string name="frame_simple">Bordure Simple</string>
+    <string name="frame_badge">Badge</string>
+    <string name="frame_header">Scannez-moi</string>
+    <string name="frame_text_hint">Texte de Cadre</string>
+    <string name="export_format">Format d\'exportation :</string>
+    <string name="save_and_export">Enregistrer et Exporter</string>
+
+    <string name="library_title">Bibliothèque de Codes</string>
+    <string name="tab_scanned">Scannés</string>
+    <string name="tab_created">Créés</string>
+    <string name="tab_favorites">Favoris</string>
+    <string name="search_history">Rechercher…</string>
+    <string name="empty_history">Aucun code trouvé</string>
+
+    <string name="settings_title">Préférences</string>
+    <string name="pro_card_title">QR Studio Pro</string>
+    <string name="pro_card_subtitle">Débloquez l\'exportation HD illimitée</string>
+    <string name="pro_upgrade_button">Passer à Pro</string>
+    <string name="pro_active">Abonnement Pro Actif</string>
+    <string name="pref_language">Langue</string>
+    <string name="pref_theme">Mode de Thème</string>
+    <string name="theme_dark">Sombre (Par défaut)</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_system">Système</string>
+    <string name="pref_accent">Couleur d\'Accent</string>
+    <string name="scanner_options">Options du Scanner</string>
+    <string name="haptics_label">Retour Haptique</string>
+    <string name="auto_copy_label">Copie Automatique</string>
+    <string name="auto_open_label">Ouverture Auto des Liens</string>
+    <string name="privacy_security">Confidentialité et Sécurité</string>
+    <string name="app_lock_label">Verrouillage d\'App</string>
+    <string name="clear_history">Effacer l\'Historique</string>
+
+    <string name="paywall_title">Aperture Studio Pro</string>
+    <string name="paywall_subtitle">Outils de génération et de scan de niveau maître</string>
+    <string name="feature_unlimited_export">Exportation HD Illimitée (PNG, JPG, SVG, PDF)</string>
+    <string name="feature_vector_svg">Exportation Vectorielle SVG &amp; PDF</string>
+    <string name="feature_logo_overlay">Logos de Marque Personnalisés</string>
+    <string name="feature_batch_csv">Générateur CSV et Scan en Lot</string>
+    <string name="feature_cloud_backup">Sauvegarde Chiffrée</string>
+    <string name="plan_annual_title">Pro Annuel</string>
+    <string name="plan_annual_price">$29.99 / an</string>
+    <string name="plan_annual_tag">ÉCONOMISEZ 58%</string>
+    <string name="plan_monthly_title">Pro Mensual</string>
+    <string name="plan_monthly_price">$5.99 / mois</string>
+    <string name="continue_with_pro">S\'abonner à Aperture Pro</string>
+    <string name="continue_free">Continuer Gratuitement</string>
+    <string name="restore_purchases">Restaurer les Achats</string>
+    <string name="terms_and_privacy">Conditions d\'utilisation · Politique de confidentialité</string>
+</resources>
